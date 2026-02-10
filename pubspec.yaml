@@ -1,0 +1,9 @@
+name: user_session_contract
+description: Contrato de sesión de usuario para desacoplar módulos del portal.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
